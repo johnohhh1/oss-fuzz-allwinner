@@ -1,0 +1,7 @@
+homepage: "https://github.com/BPI-SINOVOIP/BPI-H618-Android12"
+language: c
+primary_contact: "security@example.com"
+main_repo: "https://github.com/BPI-SINOVOIP/BPI-H618-Android12"
+sanitizers:
+  - address
+  - undefined
